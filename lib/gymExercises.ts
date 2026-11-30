@@ -241,7 +241,7 @@ export const EXERCISE_INFO: Record<string, ExerciseInfo> = {
       'Stand on one leg, bones stacked, eyes open.',
       'Feel three points: heel, base of the big toe, base of the little toe. Keep the base of the big toe heavy.',
       'Toes stay soft. Hold 15 to 20 seconds, 3 times, left first.',
-      'Eyes closed only once 3 x 20 seconds is clean with eyes open. Start eyes closed at 5 to 10 seconds.',
+      'Once 3 x 20 seconds is clean with eyes open, close one eye, then the other (Lawrence, Week 10). Both eyes closed only once one eye is clean, starting at 5 to 10 seconds.',
     ],
     feel: 'Quiet and easy. Small corrections at the ankle, none at the hip or arms.',
     avoid: ['The moment the toes grip, the rep is over.', 'Short and clean beats one long wobbly hold.'],
