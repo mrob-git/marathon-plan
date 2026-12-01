@@ -248,6 +248,54 @@ export const GYM_SESSIONS: GymSession[] = [
     rules: STANDARD_RULES,
     next: 'Tomorrow: sub-threshold, 15 min warm-up + 6 x 4 min at HR 157-163, 60 s jog, 10 min cool-down.',
   },
+  {
+    id: '2026-12-04',
+    date: '2026-12-04',
+    eyebrow: 'Peak 1 · Build week 1 · Day before the 5K TT',
+    title: 'Tier B + calf raises start',
+    summary: "Monday's session with your notes built in: 3 sets of Cossacks at 12 kg, prone rows at 6 kg, 3 carries, and balance moves to one eye closed. Bent-knee calf raises start today, with an extra left set because the heel raise test was L40 R45. Same loads as Monday, no jumps the day before the TT.",
+    chips: [{ text: '~60 min' }, { text: 'Isometrics 14 kg' }, { text: 'Calf raises start', warn: true }, { text: '5K TT tomorrow', warn: true }],
+    blocks: [
+      PREP,
+      {
+        title: 'Main lifts',
+        minutes: '~25 min',
+        note: "Same weights as Monday, 2 reps in reserve. Don't add load the day before the TT. Breathe out on the way down.",
+        items: [
+          { id: 'hex-bar', name: 'Hex bar deadlift', how: '2 x 6 warm-up first. 3-4 s down, 3 min rest. Monday: 75, 80, 80 kg x 6. Stay at 80', dose: '3 x 6', log: { sets: 3, count: 'reps', weighted: true, kgHint: 80 } },
+          { id: 'hip-swings', name: 'Single-leg hip swings', how: 'Front foot on a 14-inch box. Springy; stop when the pop drops. Monday: 16 kg x 10', dose: '3 x 10', log: { sets: 3, count: 'reps', weighted: true, kgHint: 16 } },
+          { id: 'split-squats', name: 'Split squats', how: '3 s down, pause, drive up. Monday: 18 kg x 10', dose: '3 x 10 each', log: { sets: 3, count: 'reps', weighted: true, kgHint: 18 } },
+          { id: 'cossack', name: 'Cossack squats', how: 'Kettlebell at 12 kg for all 3 sets (Monday you did 10, 12 and an extra 12). Only as deep as stays smooth', dose: '3 x 10 each', log: { sets: 3, count: 'reps', weighted: true, kgHint: 12 } },
+        ],
+      },
+      {
+        title: 'Upper body',
+        minutes: '~8 min',
+        items: [
+          PUSH_UPS(3),
+          { id: 'rows', name: 'Prone rows', how: 'Face down on a bench, row the dumbbells to the ribs, lower slowly. Monday: 6 kg x 10', dose: '3 x 10', log: { sets: 3, count: 'reps', weighted: true, kgHint: 6 } },
+        ],
+      },
+      {
+        title: 'Left ankle prehab',
+        minutes: '~14 min',
+        note: 'Left side first and a bit longer. Slow and controlled, nothing should burn. Balance moves on: 3 x 20 s was clean on Monday.',
+        items: [
+          { id: 'tib-release', name: 'Tibialis anterior release', how: 'Ball or roller on the front of the shin, outside the bone', dose: '60 s each' },
+          { id: 'foot-doming', name: 'Foot doming', how: 'Lift the arch without curling the toes', dose: '5 x 10 s each' },
+          { id: 'big-toe-press', name: 'Big toe press', how: 'Big toe down, other four toes up. Left first, straight before the balance', dose: '5 x 5 s each' },
+          { id: 'sl-balance', name: 'Single-leg balance, one eye closed', how: 'Base of the big toe heavy, toes soft. Each side: 1 set right eye closed, 1 set left eye closed, 1 set whichever was harder. The rep ends when the toes grip. Left leg first. Both eyes closed only once this is clean', dose: '3 x 15-20 s each' },
+          { ...ISOMETRIC_14(2), how: 'In the turn-and-step position, weight through the base of the big toe. Never below neutral. Left first' },
+          { id: 'calf-raises', name: 'Bent-knee rotational calf raises', how: 'Flat ground, never off a step. 3 s up, 3 s down, knee soft. Bodyweight. Extra left set because the left was under 90% of the right (40 v 45)', dose: 'Left 3 x 10, right 2 x 10', log: { sets: 3, count: 'reps', weighted: false } },
+          BAND_EVERSION,
+        ],
+      },
+      { title: 'Finish', minutes: '~4 min', items: [{ ...CARRY, dose: '3 x 30 m', log: { sets: 3, count: 'm', weighted: true, kgHint: 16 } }] },
+    ],
+    leftOut: 'No heel raise test today (next one with the Sun 6 Dec retests). Isometrics stay at 14 kg until Mon 7 Dec. If the calf or Achilles feels stiff today, skip the calf raises and start them on Monday instead.',
+    rules: STANDARD_RULES,
+    next: 'Tomorrow: 5K TT. Carbons and chest strap. 15 min easy with 4 strides, 5K all out (first 3 km 4:15-4:18), 10 min easy.',
+  },
 ]
 
 // --- Run-day routine ----------------------------------------------------------

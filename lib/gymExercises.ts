@@ -247,6 +247,18 @@ export const EXERCISE_INFO: Record<string, ExerciseInfo> = {
     avoid: ['The moment the toes grip, the rep is over.', 'Short and clean beats one long wobbly hold.'],
     video: search('single leg balance foot tripod soft toes'),
   },
+  'calf-raises': {
+    why: 'Builds the soleus and calf for the Peak mileage, bent-knee so the soleus does the work. The rotation lines the load up through the base of the big toe, which is the part of the left foot that wobbles.',
+    steps: [
+      'Flat ground, fingertips on a wall, standing on one leg with the knee slightly bent.',
+      'Rise for 3 seconds, turning the heel slightly in so the weight rolls onto the base of the big toe.',
+      'Lower for 3 seconds to flat. Never below flat, so no step.',
+      'Left first. P1: bodyweight, 2 x 10 each, plus an extra left set while the left is under 90% of the right.',
+    ],
+    feel: 'Deep in the calf, low down. Even and smooth, no cramp.',
+    avoid: ['Toes gripping or the knee straightening as you tire.', 'Any Achilles pain: stop and skip them until the next session.'],
+    video: watch('M5zL9EEoNx8', 'Single Leg Bent Knee Calf Raise'),
+  },
   'iso-hold': {
     why: 'A long hold on the forefoot builds tendon tolerance in the calf and Achilles without the strain of moving reps.',
     steps: [
