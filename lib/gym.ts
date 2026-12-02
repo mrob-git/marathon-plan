@@ -198,7 +198,7 @@ export const GYM_SESSIONS: GymSession[] = [
       ...STANDARD_RULES.slice(0, 1),
       'Nothing should feel hard today. If a set does, stop there.',
     ],
-    next: 'Tomorrow: carbons and chest strap. 15 min easy with 4 strides, 5K all out (first km 4:15-4:18), 10 min easy.',
+    next: 'Tomorrow: carbons and chest strap. 15 min easy with 4 x 20 s strides (60-90 s walk/jog back), 5K all out (first km 4:15-4:18), 10 min easy.',
   },
   {
     id: '2026-11-30',
@@ -294,7 +294,7 @@ export const GYM_SESSIONS: GymSession[] = [
     ],
     leftOut: 'No heel raise test today (next one with the Sun 6 Dec retests). Isometrics stay at 14 kg until Mon 7 Dec. If the calf or Achilles feels stiff today, skip the calf raises and start them on Monday instead.',
     rules: STANDARD_RULES,
-    next: 'Tomorrow: 5K TT. Carbons and chest strap. 15 min easy with 4 strides, 5K all out (first 3 km 4:15-4:18), 10 min easy.',
+    next: 'Tomorrow: 5K TT. Carbons and chest strap. 15 min easy with 4 x 20 s strides (60-90 s walk/jog back), 5K all out (first 3 km 4:15-4:18), 10 min easy.',
   },
 ]
 

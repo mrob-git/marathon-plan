@@ -394,8 +394,8 @@ function buildPeakPhase(): TrainingWeek[] {
       note: 'Peak 1. Build block 1 of 4. 5K time trial on Saturday (moved from 28 Nov for wind and rain), so the sub-threshold session moves to Tuesday this week (Mike, 28 Nov) and Thursday is easy. From Peak 2 reps go back to Thursday at TT-based paces. No hamstring ball work the morning of the reps or the TT. If anything niggles, the TT becomes 50 min easy.',
       sessions: [
         { day: 'Tuesday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 6 x 4 min at HR 157-163 (~4:55-5:00/km, pace comes off HR), 60 sec jog + 10 min CD', mins: 54 },
-        { day: 'Thursday', type: 'Easy', desc: 'Easy aerobic run + 4 x 20 sec strides (TT warm-up rehearsal) — HR under 150', mins: 45 },
-        { day: 'Saturday', type: 'Race', desc: '5K time trial in carbons, chest strap — 15 min easy + 4 strides, 5K all out (first 3 km 4:15-4:18), 10 min easy', mins: 50 },
+        { day: 'Thursday', type: 'Easy', desc: 'Easy aerobic run + 4 x 20 sec strides, about 75 sec walk/jog back between (TT warm-up rehearsal) — HR under 150', mins: 45 },
+        { day: 'Saturday', type: 'Race', desc: '5K time trial in carbons, chest strap — 15 min easy + 4 x 20 sec strides (60-90 sec walk/jog back), 5K all out (first 3 km 4:15-4:18), 10 min easy', mins: 50 },
         { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150 (cut to 75 if legs are heavy after the TT)', mins: 85 },
       ],
     },
@@ -403,7 +403,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 2.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 60 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 5 x 5 min at HR 157-163 (~4:45-4:55/km), 60 sec jog + 10 min CD', mins: 54 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 60 },
         { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150', mins: 95 },
@@ -413,7 +413,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 3.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 60 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 6 x 5 min at HR 157-163 (~4:45-4:55/km), 60 sec jog + 10 min CD', mins: 60 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
         { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150', mins: 105 },
@@ -433,7 +433,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 5. Build block 2. Wednesday easy run comes back: five runs a week from here.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 60 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150, keep it very easy', mins: 35 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 4 x 8 min at HR 157-163 (~4:45-4:55/km), 90 sec jog + 10 min CD', mins: 62 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 60 },
@@ -444,7 +444,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 6.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 60 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 40 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 5 x 8 min at HR 157-163 (~4:45-4:55/km), 90 sec jog + 10 min CD', mins: 71 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
@@ -455,7 +455,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 7. First marathon-pace finish on the long run. Only one new thing this week.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 60 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 40 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 5 x 8 min at HR 157-163 (~4:45-4:55/km), 90 sec jog + 10 min CD', mins: 71 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
@@ -477,7 +477,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 9. Build block 3. Longer sub-threshold reps.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 65 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 65 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 3 x 12 min at HR 157-163 (~4:45-4:55/km), 120 sec jog + 10 min CD', mins: 65 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
@@ -488,7 +488,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 10.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 65 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 65 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 4 x 10 min at HR 157-163 (~4:45-4:55/km), 90 sec jog + 10 min CD', mins: 70 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 70 },
@@ -499,7 +499,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 11.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 65 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 65 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 3 x 15 min at HR 157-163 (~4:45-4:55/km), 120 sec jog + 10 min CD', mins: 74 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 70 },
@@ -510,10 +510,10 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 12 — recovery week with a half marathon tune-up on Sunday (race or solo time trial, event to confirm). Target sub-1:30 checks 3:10 is on.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 50 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 50 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 35 },
         { day: 'Thursday', type: 'Intervals', desc: '15 min WU + 4 x 3 min at HR 157-163, 60 sec jog + 10 min CD — sharpener', mins: 40 },
-        { day: 'Saturday', type: 'Easy', desc: 'Easy 20 min + 4 x 20 sec strides', mins: 25 },
+        { day: 'Saturday', type: 'Easy', desc: 'Easy 20 min + 4 x 20 sec strides, 60-90 sec walk/jog back', mins: 25 },
         { day: 'Sunday', type: 'Race', desc: 'HALF MARATHON TUNE-UP — even pacing, aim 4:15-4:20/km', mins: 110 },
       ],
     },
@@ -532,7 +532,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 14.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 65 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 65 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 2 x 20 min at HR 157-163 (~4:45-4:55/km), 180 sec jog + 10 min CD', mins: 68 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 70 },
@@ -543,7 +543,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 15.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 60 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 3 x 15 min at HR 157-163 (~4:45-4:55/km), 120 sec jog + 10 min CD', mins: 74 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
@@ -565,7 +565,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 17. Biggest week.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 60 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 2 x 20 min at HR 157-163 (~4:45-4:55/km), 180 sec jog + 10 min CD', mins: 68 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
@@ -576,7 +576,7 @@ function buildPeakPhase(): TrainingWeek[] {
     {
       note: 'Peak 18. Final long run (~32 km), three weeks before race day.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 60 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 3 x 12 min at HR 157-163 (~4:45-4:55/km), 120 sec jog + 10 min CD', mins: 65 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
@@ -610,7 +610,7 @@ function buildTaperPhase(): TrainingWeek[] {
     {
       note: 'Taper 1. Volume down about 20%, keep some sharpness.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 55 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 55 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 40 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 3 x 10 min at HR 157-163, 90 sec jog + 10 min CD', mins: 58 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 55 },
@@ -621,7 +621,7 @@ function buildTaperPhase(): TrainingWeek[] {
     {
       note: 'Taper 2. Volume down about 40%. Last marathon-pace session Thursday.',
       sessions: [
-        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides — HR under 150', mins: 45 },
+        { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 45 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 35 },
         { day: 'Thursday', type: 'Marathon Pace', desc: '15 min WU + 20 min at marathon pace 4:30/km + 10 min CD', mins: 45 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
@@ -634,7 +634,7 @@ function buildTaperPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Monday', type: 'Easy', desc: 'Easy 30 min', mins: 30 },
         { day: 'Tuesday', type: 'Easy', desc: 'Easy 35 min + 4 x 1 min at marathon pace', mins: 35 },
-        { day: 'Thursday', type: 'Strides', desc: 'Easy 25 min + 4 x 20 sec strides', mins: 25 },
+        { day: 'Thursday', type: 'Strides', desc: 'Easy 25 min + 4 x 20 sec strides, 60-90 sec walk/jog back', mins: 25 },
         { day: 'Friday', type: 'Easy', desc: '10 min easy shakeout', mins: 10 },
         { day: 'Saturday', type: 'Race', desc: 'LONDON MARATHON — Saturday 24 April. A goal 3:10:00 (4:30/km)', mins: 190 },
       ],
