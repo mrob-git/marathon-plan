@@ -32,7 +32,7 @@ export default function PacesTab() {
       name: 'LT2 and above',
       bpm: '170+',
       color: '#f87171',
-      pace: '< 4:25/km',
+      pace: '< 4:30/km',
       description: 'At or above LT2 (4.0 mMol/L at 170 bpm). Races only; no VO2max work in this plan.',
     },
   ]
@@ -40,7 +40,7 @@ export default function PacesTab() {
   const targetPaces = [
     { label: 'Marathon target (3:10)', pace: '4:30/km', hr: 'under 165 bpm', notes: 'A goal. Race effort and long-run finishes' },
     { label: 'Half marathon tune-up', pace: '4:15–4:20/km', hr: '165–170 bpm', notes: 'Wilmslow, Sun 21 Mar 2027 (not entered yet)' },
-    { label: 'Sub-threshold reps', pace: '4:45–4:55/km', hr: '157–163 bpm', notes: 'Thursday quality' },
+    { label: 'Sub-threshold reps', pace: '4:42–4:57/km', hr: '157–163 bpm', notes: 'Thursday quality, Megablast. HR rules; pace is a ceiling. 3 min 4:42–4:50, 5–6 min 4:45–4:52, 10 min 4:50–4:57 (from 5K TT 20:57, 5 Dec 2026)' },
     { label: 'Steady run', pace: '5:30–5:50/km', hr: '148–155 bpm', notes: 'Never over LT1' },
     { label: 'Long run (easy part)', pace: '6:00–6:30/km', hr: 'under 150 bpm', notes: 'Easy zone' },
     { label: 'Easy run', pace: '6:00–6:40/km', hr: 'under 150 bpm', notes: 'Easy zone' },

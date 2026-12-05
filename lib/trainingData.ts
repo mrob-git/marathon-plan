@@ -405,7 +405,7 @@ function buildPeakPhase(): TrainingWeek[] {
       note: 'Peak 2.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 5 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 60 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 5 min at HR 157-163 (pace comes off HR; Megablast guide 4:45-4:52/km, never faster), 60 sec jog + 10 min CD', mins: 60 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 60 },
         { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150', mins: 95 },
       ],
@@ -415,7 +415,7 @@ function buildPeakPhase(): TrainingWeek[] {
       note: 'Peak 3.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 3 x 10 min at HR 157-163 (pace comes off HR), 90 sec jog + 10 min CD', mins: 58 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 3 x 10 min at HR 157-163 (pace comes off HR; Megablast guide 4:50-4:57/km, never faster), 90 sec jog + 10 min CD', mins: 58 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
         { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150', mins: 105 },
       ],
@@ -425,7 +425,7 @@ function buildPeakPhase(): TrainingWeek[] {
       note: 'Peak 4 — recovery week over Christmas. Cut volume, keep it easy and flexible around plans.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (recovery week: short reps) — 15 min WU + 8 x 3 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 56 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (recovery week: short reps) — 15 min WU + 8 x 3 min at HR 157-163 (pace comes off HR; Megablast guide 4:42-4:50/km, never faster), 60 sec jog + 10 min CD', mins: 56 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 50 },
         { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150', mins: 80 },
       ],
@@ -436,7 +436,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150, keep it very easy', mins: 35 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 5 x 6 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 59 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 5 x 6 min at HR 157-163 (pace comes off HR; Megablast guide 4:45-4:52/km, never faster), 60 sec jog + 10 min CD', mins: 59 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 60 },
         { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150', mins: 110 },
       ],
@@ -447,7 +447,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 40 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 3 x 10 min at HR 157-163 (pace comes off HR), 90 sec jog + 10 min CD', mins: 58 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 3 x 10 min at HR 157-163 (pace comes off HR; Megablast guide 4:50-4:57/km, never faster), 90 sec jog + 10 min CD', mins: 58 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
         { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150', mins: 120 },
       ],
@@ -458,7 +458,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 40 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (lighter staple: 3 min reps) — 15 min WU + 10 x 3 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 64 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (lighter staple: 3 min reps) — 15 min WU + 10 x 3 min at HR 157-163 (pace comes off HR; Megablast guide 4:42-4:50/km, never faster), 60 sec jog + 10 min CD', mins: 64 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
         { day: 'Sunday', type: 'Long', desc: 'Long run — easy (HR under 150), last 20 min at marathon pace 4:30/km (HR under 165)', mins: 125 },
       ],
@@ -469,7 +469,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 50 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 35 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (recovery week: short reps) — 15 min WU + 8 x 3 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 56 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (recovery week: short reps) — 15 min WU + 8 x 3 min at HR 157-163 (pace comes off HR; Megablast guide 4:42-4:50/km, never faster), 60 sec jog + 10 min CD', mins: 56 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 55 },
         { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150', mins: 95 },
       ],
@@ -480,7 +480,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 65 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 6 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 66 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 6 min at HR 157-163 (pace comes off HR; Megablast guide 4:45-4:52/km, never faster), 60 sec jog + 10 min CD', mins: 66 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
         { day: 'Sunday', type: 'Long', desc: 'Long run — easy (HR under 150), last 30 min at marathon pace 4:30/km (HR under 165)', mins: 135 },
       ],
@@ -491,7 +491,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 65 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 4 x 10 min at HR 157-163 (pace comes off HR), 90 sec jog + 10 min CD', mins: 70 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 4 x 10 min at HR 157-163 (pace comes off HR; Megablast guide 4:50-4:57/km, never faster), 90 sec jog + 10 min CD', mins: 70 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 70 },
         { day: 'Sunday', type: 'Long', desc: 'Long run — easy (HR under 150), last 35 min at marathon pace 4:30/km (HR under 165)', mins: 140 },
       ],
@@ -502,7 +502,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 65 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (lighter staple: 3 min reps) — 15 min WU + 10 x 3 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 64 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (lighter staple: 3 min reps) — 15 min WU + 10 x 3 min at HR 157-163 (pace comes off HR; Megablast guide 4:42-4:50/km, never faster), 60 sec jog + 10 min CD', mins: 64 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 70 },
         { day: 'Sunday', type: 'Long', desc: 'Long run — easy (HR under 150), last 40 min at marathon pace 4:30/km (HR under 165)', mins: 145 },
       ],
@@ -524,7 +524,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 50 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 40 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (lighter staple: 3 min reps) — 15 min WU + 10 x 3 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 64 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (lighter staple: 3 min reps) — 15 min WU + 10 x 3 min at HR 157-163 (pace comes off HR; Megablast guide 4:42-4:50/km, never faster), 60 sec jog + 10 min CD', mins: 64 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 70 },
         { day: 'Sunday', type: 'Long', desc: 'Long run — easy (HR under 150), last 40 min at marathon pace 4:30/km (HR under 165)', mins: 150 },
       ],
@@ -535,7 +535,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 65 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 4 x 10 min at HR 157-163 (pace comes off HR), 90 sec jog + 10 min CD', mins: 70 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 4 x 10 min at HR 157-163 (pace comes off HR; Megablast guide 4:50-4:57/km, never faster), 90 sec jog + 10 min CD', mins: 70 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 70 },
         { day: 'Sunday', type: 'Long', desc: 'Long run — easy (HR under 150), last 45 min at marathon pace 4:30/km (HR under 165)', mins: 160 },
       ],
@@ -546,7 +546,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 6 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 66 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 6 min at HR 157-163 (pace comes off HR; Megablast guide 4:45-4:52/km, never faster), 60 sec jog + 10 min CD', mins: 66 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
         { day: 'Sunday', type: 'Long', desc: 'Long run — easy (HR under 150), last 50 min at marathon pace 4:30/km (HR under 165)', mins: 170 },
       ],
@@ -557,7 +557,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 50 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 40 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (recovery week: short reps) — 15 min WU + 8 x 3 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 56 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (recovery week: short reps) — 15 min WU + 8 x 3 min at HR 157-163 (pace comes off HR; Megablast guide 4:42-4:50/km, never faster), 60 sec jog + 10 min CD', mins: 56 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 60 },
         { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150', mins: 110 },
       ],
@@ -568,7 +568,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 4 x 10 min at HR 157-163 (pace comes off HR), 90 sec jog + 10 min CD', mins: 70 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 4 x 10 min at HR 157-163 (pace comes off HR; Megablast guide 4:50-4:57/km, never faster), 90 sec jog + 10 min CD', mins: 70 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
         { day: 'Sunday', type: 'Long', desc: 'Long run — easy (HR under 150), last 55 min at marathon pace 4:30/km (HR under 165)', mins: 175 },
       ],
@@ -579,7 +579,7 @@ function buildPeakPhase(): TrainingWeek[] {
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 6 min at HR 157-163 (pace comes off HR), 60 sec jog + 10 min CD', mins: 66 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 6 min at HR 157-163 (pace comes off HR; Megablast guide 4:45-4:52/km, never faster), 60 sec jog + 10 min CD', mins: 66 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 65 },
         { day: 'Sunday', type: 'Long', desc: 'Long run — easy (HR under 150), last 60 min at marathon pace 4:30/km (HR under 165) — dress rehearsal: race kit, race breakfast, 120 g carbs/hr', mins: 180 },
       ],
