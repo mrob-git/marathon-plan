@@ -411,7 +411,7 @@ function buildPeakPhase(): TrainingWeek[] {
     },
     // Week 3
     {
-      note: 'Peak 3.',
+      note: 'Peak 3. Gym: calf isometrics stay at 14 kg (Mike, 7 Dec), because the hamstring bridge hold started Mon 7 Dec (Mon and Fri) as the one new load. 16 kg reviewed in Peak 5.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 6 x 5 min at HR 157-163 (~4:45-4:55/km), 60 sec jog + 10 min CD', mins: 60 },
@@ -421,7 +421,7 @@ function buildPeakPhase(): TrainingWeek[] {
     },
     // Week 4
     {
-      note: 'Peak 4 — recovery week over Christmas. Cut volume, keep it easy and flexible around plans. Gym: single-leg bridge isometric starts Mon 21 Dec (heel on a bench, 3 x 30 s each side, Mon and Fri), the hamstring tendon prehab agreed 7 Dec.',
+      note: 'Peak 4 — recovery week over Christmas. Cut volume, keep it easy and flexible around plans.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 4 x 4 min at HR 157-163 (~4:45-4:55/km), 60 sec jog + 10 min CD', mins: 44 },
