@@ -296,6 +296,63 @@ export const GYM_SESSIONS: GymSession[] = [
     rules: STANDARD_RULES,
     next: 'Tomorrow: 5K TT. Carbons and chest strap. 15 min easy with 4 x 20 s strides (60-90 s walk/jog back), 5K all out (first 3 km 4:15-4:18), 10 min easy.',
   },
+  {
+    id: '2026-12-07',
+    date: '2026-12-07',
+    eyebrow: 'Peak 2 · Build week 2',
+    title: 'Tier B + hamstring hold starts',
+    summary: "Same loads as last Monday. The hamstring bridge hold starts today (Mon and Fri from now on). It's this week's one new load, so the calf isometrics stay at 14 kg. Your left calf and arch are tired after the TT and the long run, so it's isometrics only today, no calf raises. The two upper-back moves from the left-side plan start today too. Reps are Thursday, so 2 reps in reserve on the lifts.",
+    chips: [{ text: '~65 min' }, { text: 'Isometrics 14 kg' }, { text: 'Hamstring hold starts', warn: true }, { text: 'No calf raises today', warn: true }],
+    blocks: [
+      PREP,
+      {
+        title: 'Main lifts',
+        minutes: '~25 min',
+        note: 'Same weights as last Monday, 2 reps in reserve. Breathe out on the way down.',
+        items: [
+          { id: 'hex-bar', name: 'Hex bar deadlift', how: '2 x 6 warm-up first. 3-4 s down, 3 min rest. Last Monday: 75, 80, 80 kg x 6. Stay at 80', dose: '3 x 6', log: { sets: 3, count: 'reps', weighted: true, kgHint: 80 } },
+          { id: 'hip-swings', name: 'Single-leg hip swings', how: 'Front foot on a 14-inch box. Springy; stop when the pop drops. Friday: 16 kg x 10', dose: '3 x 10', log: { sets: 3, count: 'reps', weighted: true, kgHint: 16 } },
+          { id: 'split-squats', name: 'Split squats', how: '3 s down, pause, drive up. Last Monday: 18 kg x 10', dose: '3 x 10 each', log: { sets: 3, count: 'reps', weighted: true, kgHint: 18 } },
+          { id: 'cossack', name: 'Cossack squats', how: 'Kettlebell 12 kg. Only as deep as stays smooth', dose: '3 x 10 each', log: { sets: 3, count: 'reps', weighted: true, kgHint: 12 } },
+        ],
+      },
+      {
+        title: 'Hamstring tendon (new)',
+        minutes: '~3 min',
+        note: 'Hamstring tendon prehab, agreed 7 Dec. Mon and Fri. Each clean week, step up one thing: 3 x 45 s, then the heel further away, then a dumbbell on the hip. From Mon 18 Jan, Monday becomes a single-leg Romanian deadlift.',
+        items: [
+          { id: 'ham-bridge-hold', name: 'Single-leg bridge hold, heel on a bench', how: 'On your back, one heel on the bench, knee slightly bent, other knee pulled in. Push through the heel, lift the hips level and hold. Left first. About 7/10 effort. Press through the heel with the toes relaxed, which spares the tired arch', dose: '3 x 30 s each', log: { sets: 3, count: 'secs', weighted: false } },
+        ],
+      },
+      {
+        title: 'Upper body',
+        minutes: '~12 min',
+        items: [
+          PUSH_UPS(3),
+          { id: 'rows', name: 'Prone rows', how: 'Face down on a bench, row the dumbbells to the ribs, lower slowly. Last Monday: 6 kg x 10', dose: '3 x 10', log: { sets: 3, count: 'reps', weighted: true, kgHint: 6 } },
+          { id: 'face-pull', name: 'Band face pull with external rotation (new)', how: 'Band at head height. Pull to the face, elbows high, then rotate the hands back. Shoulders down, neck long', dose: '2 x 15', log: { sets: 2, count: 'reps', weighted: false } },
+          { id: 'prone-y', name: 'Prone Y raise (new)', how: 'Face down, arms in a Y, thumbs up. Lift, hold 3 s, lower. No weight. Neck long, chin tucked', dose: '2 x 10', log: { sets: 2, count: 'reps', weighted: false } },
+        ],
+      },
+      {
+        title: 'Left ankle prehab',
+        minutes: '~12 min',
+        note: 'Left side first. Isometrics only today, kept at 14 kg. No calf raises (left calf and arch tired after the TT and the long run).',
+        items: [
+          { id: 'tib-release', name: 'Tibialis anterior release', how: 'Ball or roller on the front of the shin, outside the bone', dose: '60 s each' },
+          { id: 'foot-doming', name: 'Foot doming', how: 'Lift the arch without curling the toes', dose: '5 x 10 s each' },
+          { id: 'big-toe-press', name: 'Big toe press', how: 'Big toe down, other four toes up. Left first, straight before the balance', dose: '5 x 5 s each' },
+          { id: 'sl-balance', name: 'Single-leg balance, one eye closed', how: 'Base of the big toe heavy, toes soft. Each side: 1 set right eye closed, 1 set left eye closed, 1 set whichever was harder. The rep ends when the toes grip. Left leg first', dose: '3 x 15-20 s each' },
+          { ...ISOMETRIC_14(2), how: 'In the turn-and-step position, weight through the base of the big toe. Never below neutral. Left first. Stays at 14 kg because the hamstring hold is this week\'s new load' },
+          BAND_EVERSION,
+        ],
+      },
+      { title: 'Finish', minutes: '~4 min', items: [{ ...CARRY, dose: '3 x 30 m', log: { sets: 3, count: 'm', weighted: true, kgHint: 16 } }] },
+    ],
+    leftOut: 'No calf raises today (tired left calf and arch). They come back Fri 11 Dec at the same dose (left 3 x 10, right 2 x 10). Isometrics stay at 14 kg; 16 kg is reviewed in Peak 5. If the arch complains on the backward walk, carry forwards only.',
+    rules: [...STANDARD_RULES, 'Hamstring hold: an ache at the sit bone on a hard chair the next morning above 2/10 means drop it for a week.'],
+    next: 'Tomorrow: 60 min easy + 6 x 20 s strides (60-90 s walk/jog back), HR under 150.',
+  },
 ]
 
 // --- Run-day routine ----------------------------------------------------------
