@@ -39,7 +39,7 @@ export default function InjuryTab() {
   const mine: Protocol[] = [
     {
       condition: 'Left-side neural tension · neck, traps, hip, hamstring, soleus',
-      symptoms: 'Comes and goes, always the left side. Treated as neural (dural) tension plus a guarding nervous system, not short muscles: calm it, make the nerves glide, then load. Phase 1 Calm 30 Nov-20 Dec, Phase 2 Glide 21 Dec-17 Jan (tensioners, hamstring isometrics, suitcase carry) if the 20 Dec retest passes, Phase 3 Hold from 18 Jan. Tests: Sun 29 Nov baseline, Sun 20 Dec, then each recovery week. Full plan: claude.ai/artifact/9XD9QHKBVb7zzgZGtK3sE1',
+      symptoms: 'Comes and goes, always the left side. Treated as neural (dural) tension plus a guarding nervous system, not short muscles: calm it, make the nerves glide, then load. Phase 1 Calm 30 Nov-20 Dec, Phase 2 Glide 21 Dec-17 Jan (tensioners, suitcase carry; hamstring isometrics started early, 7 Dec) if the 20 Dec retest passes, Phase 3 Hold from 18 Jan. Tests: Sun 29 Nov baseline, Sun 20 Dec, then each recovery week. Full plan: claude.ai/artifact/9XD9QHKBVb7zzgZGtK3sE1',
       acuteLabel: 'EVERY MORNING · ~10 MIN (AFTER RESONANCE BREATHING)',
       acute: [
         'Breathing cues: tongue on palate, jaw soft, hand on left lower ribs; hum the exhale for the last 2 min.',
@@ -76,7 +76,9 @@ export default function InjuryTab() {
         'Massage ball pin-and-floss on a hard chair: 2 spots per leg, pressure 5–6/10. Hold 30 s until it eases, then straighten and bend the knee slowly 10 times over the ball.',
         'Then the lying nerve floss (rope, 10 steps, 10 foot pumps, 10 wiggle-waggles). On run days it moves here; don\'t do it twice.',
         'No ball work the morning of a Thursday session or TT. Never press on the sit bone or behind the knee. Bruised next day = too much pressure.',
-        'Strength: single-leg bridge isometric, heel on a box, 3 x 30 s each, Mon gym from 28 Dec. No Nordics this cycle.',
+        'Strength stage 1 (tendon prehab, agreed 7 Dec), from Mon 7 Dec: single-leg bridge isometric, heel on a bench, knee slightly bent, hips level, 3 x 30 s each side at ~7/10, Mon and Fri gym, left first. Each clean week, one step: 3 x 45 s, then heel further away, then a dumbbell on the hip.',
+        'Strength stage 2, from Mon 18 Jan: Mon becomes single-leg Romanian deadlift, dumbbell in the opposite hand, 3 s down, 3 x 8 each (start with a weight you could lift 15 times). Fri keeps the bridge hold. Taper: Fri bridge only.',
+        'Why: hex bar keeps the hip fairly upright and hip swings are spring work; nothing else loads the tendon slowly with the hip bent. Sit bone ache on a hard chair next morning above 2/10 = drop back a stage for a week. No Nordics this cycle.',
       ],
       flag: 'Pain high up near the sit bone (worse sitting on a hard chair), or tightness that builds during Thursday reps → stop the reps, jog easy home, log it here.',
     },
@@ -175,7 +177,7 @@ export default function InjuryTab() {
         'Avoid aggressive stretching in first 72h.',
       ],
       rehab: [
-        'Nordic hamstring curls — progressive. 3×5 to 3×10.',
+        'Nordic hamstring curls: not this cycle (Mike, Nov 2026). See the left hamstring card for the strength plan.',
         'Romanian deadlift (light) 3×10.',
         'Glute bridges 3×12.',
         'Walking lunges with control.',
