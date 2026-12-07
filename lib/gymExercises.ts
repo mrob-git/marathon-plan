@@ -481,6 +481,40 @@ export const EXERCISE_INFO: Record<string, ExerciseInfo> = {
     avoid: ['This one set is the calf work for the day.'],
     video: watch('M5zL9EEoNx8', 'Single Leg Bent Knee Calf Raise'),
   },
+  'ham-bridge-hold': {
+    why: 'Loads the hamstring tendon near the sit bone with the hip straight, so the tendon works hard without being squeezed against the bone. Stage 1 of the high-hamstring prehab.',
+    steps: [
+      'Lie on your back with one heel on a bench, knee slightly bent. Pull the other knee towards your chest.',
+      'Push down through the heel and lift the hips until they are level with the knee. Keep the pelvis square.',
+      'Hold for 30 seconds at about 7/10 effort, breathing normally. Left side first, then right. 3 holds each side.',
+      'Progress one step per clean week: 45 s holds, then the heel further away (straighter knee), then a dumbbell on the hip.',
+    ],
+    feel: 'Hard, even work in the back of the thigh and glute. Nothing at the sit bone.',
+    avoid: ['Cramp: bend the knee a little more.', 'Pain at the sit bone during or the next morning above 2/10: stop and drop it for a week.', 'Toes gripping or arching the low back.'],
+    video: search('single leg bridge isometric hold heel on bench hamstring'),
+  },
+  'face-pull': {
+    why: 'Wakes up the upper back and the shoulder\'s outward rotators, part of the left-side neck and trap plan.',
+    steps: [
+      'Band anchored at head height. Hold it with the palms down.',
+      'Pull towards your face, elbows high and wide.',
+      'At the end, rotate the hands back so the knuckles point to the ceiling. Return slowly.',
+    ],
+    feel: 'Between the shoulder blades and the back of the shoulders.',
+    avoid: ['Shrugging or pushing the chin forward.', 'Arching the low back to finish the rep.'],
+    video: search('band face pull with external rotation'),
+  },
+  'prone-y': {
+    why: 'Trains the lower traps, which pull the shoulder blades down and take load off the upper traps and neck.',
+    steps: [
+      'Lie face down, forehead on a towel, arms overhead in a Y with the thumbs up.',
+      'Lift both arms a few centimetres by drawing the shoulder blades down and back.',
+      'Hold 3 seconds, lower slowly. No weight.',
+    ],
+    feel: 'Low between the shoulder blades, not the top of the shoulders.',
+    avoid: ['Lifting the head or tipping the chin up.', 'Shrugging towards the ears.'],
+    video: search('prone Y raise lower trapezius'),
+  },
 }
 
 export const exerciseInfo = (id: string): ExerciseInfo | undefined => EXERCISE_INFO[id]
