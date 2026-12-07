@@ -402,7 +402,7 @@ function buildPeakPhase(): TrainingWeek[] {
     },
     // Week 2
     {
-      note: 'Peak 2. Biggest week so far (+39 min on Peak 1), so nothing else new (weekly review 7 Dec). Rep HR rule updated 7 Dec with Mike: LT2 is probably about 172 now (5K TT averaged 181), so reps sit at 157-165 and the last minute of the final reps may drift to 168 (about 5 under LT2), never higher; watch HR alert at 168. Pace never faster than the guide (on 1 Dec reps 7-8 sped up to 4:40-4:43 downwind). Long run in the Superblast 3 and kept honest: no progression.',
+      note: 'Peak 2. Biggest week so far (+39 min on Peak 1). The only new gym item is the single-leg hamstring bridge hold (Mon/Fri from 7 Dec, Mike's call), so calf isometrics stay at 14 kg. Rep HR rule updated 7 Dec with Mike: LT2 is probably about 172 now (5K TT averaged 181), so reps sit at 157-165 and the last minute of the final reps may drift to 168 (about 5 under LT2), never higher; watch HR alert at 168. Pace never faster than the guide (on 1 Dec reps 7-8 sped up to 4:40-4:43 downwind). Long run in the Superblast 3 and kept honest: no progression.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 5 min at HR 157-165; the last minute of the final reps may drift to 168, never higher (watch HR alert at 168). Rep 1 at 4:55-5:00/km to settle, then the Megablast guide 4:45-4:52/km, never faster, even downwind. Over 168 = next rep 10 sec/km slower. 60 sec easy jog or walk + 10 min CD', mins: 60 },
