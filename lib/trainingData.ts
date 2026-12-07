@@ -421,7 +421,7 @@ function buildPeakPhase(): TrainingWeek[] {
     },
     // Week 4
     {
-      note: 'Peak 4 — recovery week over Christmas. Cut volume, keep it easy and flexible around plans.',
+      note: 'Peak 4 — recovery week over Christmas. Cut volume, keep it easy and flexible around plans. Gym: single-leg bridge isometric starts Mon 21 Dec (heel on a bench, 3 x 30 s each side, Mon and Fri), the hamstring tendon prehab agreed 7 Dec.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 45 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold — 15 min WU + 4 x 4 min at HR 157-163 (~4:45-4:55/km), 60 sec jog + 10 min CD', mins: 44 },
@@ -464,7 +464,7 @@ function buildPeakPhase(): TrainingWeek[] {
     },
     // Week 8
     {
-      note: 'Peak 8 — recovery week. Thursday light, long run easy.',
+      note: 'Peak 8 — recovery week. Thursday light, long run easy. Gym: Monday hamstring work steps up to single-leg Romanian deadlift (3 s down, 3 x 8 each); Friday keeps the bridge hold.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 50 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 35 },
