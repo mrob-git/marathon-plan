@@ -412,7 +412,7 @@ function buildPeakPhase(): TrainingWeek[] {
     },
     // Week 3
     {
-      note: 'Peak 3.',
+      note: 'Peak 3. Gym: calf isometrics stay at 14 kg (Mike, 7 Dec), because the hamstring bridge hold started Mon 7 Dec (Mon and Fri) as the one new load. 16 kg reviewed in Peak 5.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
         { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 10 min reps) — 15 min WU + 3 x 10 min at HR 157-163 (pace comes off HR; Megablast guide 4:50-4:57/km, never faster), 90 sec jog + 10 min CD', mins: 58 },
@@ -465,7 +465,7 @@ function buildPeakPhase(): TrainingWeek[] {
     },
     // Week 8
     {
-      note: 'Peak 8 — recovery week. Thursday light, long run easy.',
+      note: 'Peak 8 — recovery week. Thursday light, long run easy. Gym: Monday hamstring work steps up to single-leg Romanian deadlift (3 s down, 3 x 8 each); Friday keeps the bridge hold.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 50 },
         { day: 'Wednesday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 35 },
