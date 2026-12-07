@@ -402,12 +402,12 @@ function buildPeakPhase(): TrainingWeek[] {
     },
     // Week 2
     {
-      note: 'Peak 2.',
+      note: 'Peak 2. Biggest week so far (+39 min on Peak 1), so nothing else new (weekly review 7 Dec). HR ran past 163 late in both sub-threshold sessions so far (Dev 11 164-168, Peak 1 reps 7-8 168-170): set a watch HR alert at 164 for the reps. Long run in the Superblast 3 and kept honest: no progression.',
       sessions: [
         { day: 'Tuesday', type: 'Easy', desc: 'Easy aerobic run + 6 x 20 sec strides, 60-90 sec walk/jog back — HR under 150', mins: 60 },
-        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 5 min at HR 157-163 (pace comes off HR; Megablast guide 4:45-4:52/km, never faster), 60 sec jog + 10 min CD', mins: 60 },
+        { day: 'Thursday', type: 'Intervals', desc: 'Sub-threshold (staple: 5-6 min reps) — 15 min WU + 6 x 5 min at HR 157-163, watch HR alert at 164. Reps 1-2 at 4:55-5:00/km to settle; from rep 3 the Megablast guide 4:45-4:52/km (never faster) only if the last minute of rep 2 stayed at or under 160. Last minute over 163 = next rep 10 sec/km slower. 60 sec easy jog or walk + 10 min CD', mins: 60 },
         { day: 'Saturday', type: 'Easy', desc: 'Easy aerobic run — HR under 150', mins: 60 },
-        { day: 'Sunday', type: 'Long', desc: 'Easy long run — HR under 150', mins: 95 },
+        { day: 'Sunday', type: 'Long', desc: 'Easy long run in the Superblast 3 — HR under 145 for the first 60 min, then under 150. No deliberate progression', mins: 95 },
       ],
     },
     // Week 3
