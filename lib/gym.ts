@@ -353,6 +353,62 @@ export const GYM_SESSIONS: GymSession[] = [
     rules: [...STANDARD_RULES, 'Hamstring hold: an ache at the sit bone on a hard chair the next morning above 2/10 means drop it for a week.'],
     next: 'Tomorrow: 60 min easy + 6 x 20 s strides (60-90 s walk/jog back), HR under 150.',
   },
+  {
+    id: '2026-12-11',
+    date: '2026-12-11',
+    eyebrow: 'Peak 2 · Build week 2 · Sit bone settling',
+    title: 'Tier B, hip-bent loads eased',
+    summary: "Eased for the sit bone ache after the TT and the long run (7 Dec). Hip swings and Cossacks are out this week, the hex bar drops to 70 kg and split squats stay shallow, because those load the hamstring tendon with the hip bent. The bridge hold stays at 3 x 30 s with no step up: hip straight is the load the tendon wants. Calf raises come back today at the P1 dose. Isometrics stay at 14 kg.",
+    chips: [{ text: '~55 min' }, { text: 'Isometrics 14 kg' }, { text: 'No hip swings or Cossacks', warn: true }, { text: 'Calf raises back', warn: true }],
+    blocks: [
+      PREP,
+      {
+        title: 'Main lifts (eased)',
+        minutes: '~15 min',
+        note: 'Hip swings and Cossacks out this week (sit bone). Breathe out on the way down. Stop any lift that brings the sit bone above 2/10.',
+        items: [
+          { id: 'hex-bar', name: 'Hex bar deadlift', how: '2 x 6 warm-up first. 3-4 s down, 3 min rest. Lighter this week: 70 kg, not 80', dose: '3 x 6', log: { sets: 3, count: 'reps', weighted: true, kgHint: 70 } },
+          { id: 'split-squats', name: 'Split squats, shallow', how: 'Only to about half depth, torso upright. 3 s down, drive up', dose: '3 x 8 each', log: { sets: 3, count: 'reps', weighted: true, kgHint: 18 } },
+        ],
+      },
+      {
+        title: 'Hamstring tendon',
+        minutes: '~3 min',
+        note: 'No step up this week while the sit bone settles. Hold it hip-high; it should feel like work in the back of the thigh, nothing at the sit bone.',
+        items: [
+          { id: 'ham-bridge-hold', name: 'Single-leg bridge hold, heel on a bench', how: 'On your back, one heel on the bench, knee slightly bent, other knee pulled in. Push through the heel, lift the hips level and hold. Left first. About 7/10 effort. Press through the heel with the toes relaxed, which spares the tired arch', dose: '3 x 30 s each', log: { sets: 3, count: 'secs', weighted: false } },
+        ],
+      },
+      {
+        title: 'Upper body',
+        minutes: '~12 min',
+        items: [
+          PUSH_UPS(3),
+          { id: 'rows', name: 'Prone rows', how: 'Face down on a bench, row the dumbbells to the ribs, lower slowly. Monday: 6 kg x 10', dose: '3 x 10', log: { sets: 3, count: 'reps', weighted: true, kgHint: 6 } },
+          { id: 'face-pull', name: 'Band face pull with external rotation', how: 'Band at head height. Pull to the face, elbows high, then rotate the hands back. Shoulders down, neck long', dose: '2 x 15', log: { sets: 2, count: 'reps', weighted: false } },
+          { id: 'prone-y', name: 'Prone Y raise', how: 'Face down, arms in a Y, thumbs up. Lift, hold 3 s, lower. No weight. Neck long, chin tucked', dose: '2 x 10', log: { sets: 2, count: 'reps', weighted: false } },
+        ],
+      },
+      {
+        title: 'Left ankle prehab',
+        minutes: '~12 min',
+        note: 'Left side first. Calf raises are back at the P1 dose. Isometrics stay at 14 kg.',
+        items: [
+          { id: 'tib-release', name: 'Tibialis anterior release', how: 'Ball or roller on the front of the shin, outside the bone', dose: '60 s each' },
+          { id: 'foot-doming', name: 'Foot doming', how: 'Lift the arch without curling the toes', dose: '5 x 10 s each' },
+          { id: 'big-toe-press', name: 'Big toe press', how: 'Big toe down, other four toes up. Left first, straight before the balance', dose: '5 x 5 s each' },
+          { id: 'sl-balance', name: 'Single-leg balance, one eye closed', how: 'Base of the big toe heavy, toes soft. Each side: 1 set right eye closed, 1 set left eye closed, 1 set whichever was harder. The rep ends when the toes grip. Left leg first', dose: '3 x 15-20 s each' },
+          { ...ISOMETRIC_14(2), how: 'In the turn-and-step position, weight through the base of the big toe. Never below neutral. Left first. Stays at 14 kg' },
+          { id: 'calf-raises', name: 'Bent-knee rotational calf raises', how: 'Flat ground, never off a step. 3 s up, 3 s down, knee soft. Bodyweight. Skip if the left arch is still tired', dose: 'Left 3 x 10, right 2 x 10', log: { sets: 3, count: 'reps', weighted: false } },
+          BAND_EVERSION,
+        ],
+      },
+      { title: 'Finish', minutes: '~4 min', items: [{ ...CARRY, dose: '3 x 30 m', log: { sets: 3, count: 'm', weighted: true, kgHint: 16 } }] },
+    ],
+    leftOut: 'Hip swings and Cossacks are out this week for the sit bone. They come back one at a time, a clean session apart, once the hard-chair check has been 0-2 for a week. Hex bar back to 80 kg at the same time.',
+    rules: [...STANDARD_RULES, 'Sit bone: a hard-chair check above 2/10 the next morning drops the bridge hold and the hex bar for a week. No hamstring stretching, no ball near the sit bone.'],
+    next: 'Tomorrow: 60 min easy, HR under 150. Cushion on hard seats.',
+  },
 ]
 
 // --- Run-day routine ----------------------------------------------------------
