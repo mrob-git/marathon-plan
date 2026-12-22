@@ -144,7 +144,7 @@ export const EXERCISE_INFO: Record<string, ExerciseInfo> = {
     why: 'Single-leg strength in the running position, with a slow lowering for the quad and patellar tendon.',
     steps: [
       'Long split stance, front foot flat, back heel up.',
-      'Lower for 3 seconds until the back knee is just off the floor. Pause.',
+      'Lower for 3 seconds until the back knee is just off the floor, or to half depth if the session says shallow. Pause.',
       'Drive up through the whole front foot.',
       'Front knee tracks over the second toe.',
     ],
@@ -238,7 +238,7 @@ export const EXERCISE_INFO: Record<string, ExerciseInfo> = {
   'sl-balance': {
     why: "Lawrence's test of whether the leg can hold you with as little tension as possible. Your left is less steady at the front of the foot, so the left gets the attention.",
     steps: [
-      'Stand on one leg, bones stacked, eyes open.',
+      'Stand on one leg, bones stacked. Eyes open, or one eye closed if the session says so.',
       'Feel three points: heel, base of the big toe, base of the little toe. Keep the base of the big toe heavy.',
       'Toes stay soft. Hold 15 to 20 seconds, 3 times, left first.',
       'Once 3 x 20 seconds is clean with eyes open, close one eye, then the other (Lawrence, Week 10). Both eyes closed only once one eye is clean, starting at 5 to 10 seconds.',
@@ -258,6 +258,18 @@ export const EXERCISE_INFO: Record<string, ExerciseInfo> = {
     feel: 'Deep in the calf, low down. Even and smooth, no cramp.',
     avoid: ['Toes gripping or the knee straightening as you tire.', 'Any Achilles pain: stop and skip them until the next session.'],
     video: watch('M5zL9EEoNx8', 'Single Leg Bent Knee Calf Raise'),
+  },
+  'calf-raises-double': {
+    why: 'Gentle movement for a tight soleus. Both legs share the load, so it loosens the calf without tiring it. The bent knees put the work into the soleus.',
+    steps: [
+      'Stand on flat ground, feet hip width, fingertips on a wall. Bend both knees slightly and keep them bent.',
+      'Rise onto the balls of both feet for 3 seconds, weight even between left and right.',
+      'Lower for 3 seconds until your heels are back on the floor.',
+      '2 sets of 12, no weight. Rest about a minute between sets.',
+    ],
+    feel: 'Warm and easy, low down in the calf. It should feel looser by the second set.',
+    avoid: ['Knees straightening as you rise.', 'Pain above 2 out of 10, or any tingle in the foot: stop.'],
+    video: search('double leg bent knee calf raise soleus'),
   },
   'iso-hold': {
     why: 'A long hold on the forefoot builds tendon tolerance in the calf and Achilles without the strain of moving reps.',
