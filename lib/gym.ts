@@ -409,6 +409,56 @@ export const GYM_SESSIONS: GymSession[] = [
     rules: [...STANDARD_RULES, 'Sit bone: a hard-chair check above 2/10 the next morning drops the bridge hold and the hex bar for a week. No hamstring stretching, no ball near the sit bone.'],
     next: 'Tomorrow: 60 min easy, HR under 150. Cushion on hard seats.',
   },
+  {
+    id: '2026-12-22',
+    date: '2026-12-22',
+    eyebrow: 'Peak 4 · Recovery week · After the 10 x 1 min',
+    title: 'Moderate gym, forefoot rested',
+    summary: "Kept moderate: your last gym was 11 Dec, your legs did 10 x 1 min at 5K effort this morning, and resting HR is still 55 against your usual 48-50. If you go on Wed 23 Dec instead, do the same session and log it here.",
+    chips: [{ text: '~45 min' }, { text: 'Hex bar 70 kg' }, { text: 'No swings, Cossacks or calf raises', warn: true }],
+    blocks: [
+      {
+        title: 'Prep',
+        minutes: '~6 min',
+        note: 'Still flat after this? Do 2 sets of everything and go home.',
+        items: PREP.items.filter((i) => i.id === 'ball-head' || i.id === 'hip-openers'),
+      },
+      {
+        title: 'Main lifts',
+        minutes: '~15 min',
+        note: 'Breathe out on the way down. Stop any lift that brings on the sit bone ache or the foot tingle.',
+        items: [
+          { id: 'hex-bar', name: 'Hex bar deadlift', how: '2 x 6 warm-up first. 3-4 s down, 3 min rest. 70 kg, same as 11 Dec', dose: '3 x 6', log: { sets: 3, count: 'reps', weighted: true, kgHint: 70 } },
+          { id: 'split-squats', name: 'Split squats, shallow', how: 'Only to about half depth, torso upright. 3 s down, drive up. 14-16 kg, lighter than the 18 kg on 11 Dec', dose: '2 x 10 each', log: { sets: 2, count: 'reps', weighted: true, kgHint: 16 } },
+        ],
+      },
+      {
+        title: 'Upper body',
+        minutes: '~8 min',
+        items: [
+          { id: 'rows', name: 'Prone rows', how: 'Face down on a bench, row the dumbbells to the ribs, lower slowly', dose: '3 x 10', log: { sets: 3, count: 'reps', weighted: true, kgHint: 6 } },
+          { ...PUSH_UPS(2), how: 'Stop 2-3 reps short of failure', dose: '2 sets' },
+        ],
+      },
+      {
+        title: 'Hamstring, calf and foot',
+        minutes: '~14 min',
+        note: 'Left side first. Keep the load off the ball of the left foot today.',
+        items: [
+          { id: 'ham-bridge-hold', name: 'Single-leg bridge hold, heel on a bench', how: 'Push through the heel with the toes relaxed, lift the hips level and hold. About 7/10 effort. Nothing at the sit bone', dose: '3 x 30 s each', log: { sets: 3, count: 'secs', weighted: false } },
+          { ...ISOMETRIC_14(2), name: 'Calf isometric holds, whole foot flat, 14 kg', how: 'Different today: whole foot flat on the floor, not up on the forefoot as the how-to shows. Left first' },
+          { id: 'big-toe-press', name: 'Big toe press', how: 'Big toe down, other four toes up. Left first, straight before the balance', dose: '5 x 5 s each' },
+          { id: 'sl-balance', name: 'Single-leg balance, one eye closed', how: 'Weight across the whole foot, toes soft. Swap which eye is closed between sets. The rep ends when the toes grip. Left leg first', dose: '3 x 20 s each' },
+        ],
+      },
+    ],
+    leftOut: 'Hip swings, Cossacks and calf raises. The fast running gave your calves and hamstrings enough, and the ball of your left foot needs a break from forefoot loading.',
+    rules: [
+      'Foot tingle or sit bone ache: stop that exercise.',
+      STANDARD_RULES[0],
+      'If Louis has set you a gym session, do his instead and keep these limits.',
+    ],
+  },
 ]
 
 // --- Run-day routine ----------------------------------------------------------
